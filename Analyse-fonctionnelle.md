@@ -4,7 +4,7 @@ Vous trouverez [ici](https://docs.google.com/document/d/12Om7187vTFFhBPI5kAy1QlH
 
 
 ## MFC
-![MFC](https://github.com/MickaLillois/PAI/blob/main/Wiki/Analyse_fonctionnelle/MFC_PAI.PNG)
+![MFC](https://github.com/MickaLillois/PAI/blob/main/Wiki/Analyse_fonctionnelle/MFC_PAI.JPG)
 
 ## Gantt
 ![Gantt](https://github.com/MickaLillois/PAI/blob/main/Wiki/Analyse_fonctionnelle/GANTT_PAI.PNG)
