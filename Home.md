@@ -10,4 +10,6 @@ Colin DEFEVER, Mickaël CARCELES, Rudy MATHIEU, Rémi JOURNAULT
 - Préparation des livraisons -> Rémi JOURNAULT
 
 ## Structure
- - **Wiki** : vous trouverez dans ce dossier l'ensemble des sources et des documents techniques
+ - **Backend** : vous trouverez dans ce dossier l'ensemble des fonctions constituant le backend
+ - **Documentation** : vous trouverez dans ce dossier l'ensemble des documents techniques et d'organisation
+ - **Heroku** : vous trouverez dans ce dossier l'ensemble du code Heroku
